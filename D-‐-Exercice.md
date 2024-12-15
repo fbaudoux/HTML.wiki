@@ -1,4 +1,4 @@
-Faites un CV pour un chef de projet en marketing digital, utilisez vos propres données ou inventez en.
+Faites un CV en HTML, pour un chef de projet en marketing digital. Utilisez vos propres données ou inventez en.
 Vous pouvez ajouter une photo si vous voulez.
 Ci dessous, un exemple de ce qui est attendu.
 
