@@ -9,12 +9,11 @@
 9. **`<ul>`** : Crée une liste non ordonnée.
 10. **`<li>`** : Définit un élément de liste.
 11. **`<div>`** : Définit une division ou une section dans un document.
-12. **`<span>`** : Définit une section dans un document pour le style.
-13. **`<table>`** : Crée un tableau.
-14. **`<tr>`** : Définit une ligne dans un tableau.
-15. **`<td>`** : Définit une cellule de données dans un tableau.
-16. **`<br>`** : Insère une ligne de rupture.
-17. **`<hr>`** : Insère une ligne horizontale.
+12. **`<table>`** : Crée un tableau.
+13. **`<tr>`** : Définit une ligne dans un tableau.
+14. **`<td>`** : Définit une cellule de données dans un tableau.
+15. **`<br>`** : Insère une ligne de rupture.
+16. **`<hr>`** : Insère une ligne horizontale.
 
 Une page HTML, minimale : 
 
@@ -28,6 +27,6 @@ Une page HTML, minimale :
     <h1>Hello, World!</h1>
 </body>
 </html>
-
+```
 
 Créez vous une page HTML de test, et expérimentez par vous même l'utilisation de ces balises !
