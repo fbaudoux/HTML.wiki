@@ -92,3 +92,16 @@ Les structures conditionnelles permettent d'exécuter du code en fonction de cer
   }
 ?>
 ```
+
+```
+<?php
+$chaine1 = "Bonjour";
+$chaine2 = "Bonjour";
+
+if ($chaine1 == $chaine2) {
+    echo "Les chaînes sont égales.";
+} else {
+    echo "Les chaînes ne sont pas égales.";
+}
+?>
+```
