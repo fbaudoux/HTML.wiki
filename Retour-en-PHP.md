@@ -59,6 +59,37 @@ Si on demande l'affichage de la page dans le navigateur via l'url :
 
 On obtient exactement la même page que précédemment.
 
+Donc une page PHP peut contenir 0 instructions PHP ? 
+Et bien oui, l'interpréteur PHP se charge juste de remplacer tout ce qui est entre des balises PHP. 
 
+```
+<?php
+  // Votre code PHP ici
+?>
+```
+
+On va donc ajouter une balise PHP contenant une instruction à l'intérieur de notre page 
+
+```
+<h1>Hello, World!</h1>
+   <?php
+       echo '<h2>Bienvenue</h2>'
+   ?>
+```
+
+On obtient le résultat suivant :
+
+<img width="1687" alt="image" src="https://github.com/user-attachments/assets/6cef3994-c8d8-4929-9eb9-654ed1efb31f" />
+
+
+Et si on avait ajouté le code suivant à la place ? 
+```
+<h1>Hello, World!</h1>
+   <?php
+       <h2>Bienvenue</h2>
+   ?>
+```
+
+Et bien nous aurions eu une page d'erreur car PHP s'attend à recevoir des commandes PHP et non pas directement du HTML.
 
 
