@@ -1,0 +1,2 @@
+- créer un page HTML qui permet à un utilisateur de saisir 2 nombres et de sélectionner une opération
+- la page dispose d'un bouton "calculer" qui poste un formulaire vers une page PHP 
