@@ -72,8 +72,6 @@ PHP supporte plusieurs types de données pour ces variables, y compris les chaî
   $string = "Hello, World!";
   $integer = 123;
   $float = 123.45;
-  $boolean = true;
-  $array = array("apple", "banana", "cherry");
 ?>
 ```
 
@@ -91,32 +89,6 @@ Les structures conditionnelles permettent d'exécuter du code en fonction de cer
       echo "Vous êtes majeur.";
   } else {
       echo "Vous êtes mineur.";
-  }
-?>
-```
-
-#### b. Boucles
-
-Les boucles permettent d'exécuter du code de manière répétitive.
-
-```
-<?php
-  // Boucle for
-  for ($i = 0; $i < 5; $i++) {
-      echo "Numéro : " . $i . "<br>";
-  }
-
-  // Boucle while
-  $i = 0;
-  while ($i < 5) {
-      echo "Numéro : " . $i . "<br>";
-      $i++;
-  }
-
-  // Boucle foreach
-  $fruits = array("apple", "banana", "cherry");
-  foreach ($fruits as $fruit) {
-      echo "Fruit : " . $fruit . "<br>";
   }
 ?>
 ```
