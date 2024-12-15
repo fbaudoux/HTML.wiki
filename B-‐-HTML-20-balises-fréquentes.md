@@ -18,3 +18,17 @@
 18. **`<strong>`** : Définit du texte important.
 19. **`<br>`** : Insère une ligne de rupture.
 20. **`<hr>`** : Insère une ligne horizontale.
+
+
+```
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hello World</title>
+</head>
+<body>
+    <h1>Hello, World!</h1>
+</body>
+</html>
