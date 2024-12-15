@@ -1,9 +1,5 @@
 # Présentation du Langage PHP
 
-## Introduction
-
-PHP (Hypertext Preprocessor) est un langage de script côté serveur largement utilisé pour le développement web. Il est particulièrement adapté pour la création de pages web dynamiques et interactives. PHP est intégré dans le code HTML et permet de générer du contenu dynamique en fonction des interactions de l'utilisateur.
-
 ## Syntaxe de Base
 
 On vient de voir la commande echo
@@ -56,10 +52,20 @@ Zut, il n'y a pas l'espace entre le nom et le prénom
 ?>
 ```
 
+Mais le caractère espace est un caractère comme un autre...  
+Cela veut dire que je peux afficher des chaines de caractère et des variables ? 
 
-### 4. Types de Données
+```
+<?php
+  $prenom = "John";
+  $nom = "Doe";
+  echo "<h3>".$prenom . " " . $nom."</h3>";
+?>
+```
 
-PHP supporte plusieurs types de données, y compris les chaînes de caractères, les nombres, les tableaux, les objets, etc.
+### Les types des variables
+
+PHP supporte plusieurs types de données pour ces variables, y compris les chaînes de caractères, les nombres, les tableaux, etc.
 
 ```
 <?php
@@ -71,7 +77,7 @@ PHP supporte plusieurs types de données, y compris les chaînes de caractères,
 ?>
 ```
 
-### 5. Structures de Contrôle
+### Structures de Contrôle
 
 #### a. Conditions
 
@@ -112,39 +118,5 @@ Les boucles permettent d'exécuter du code de manière répétitive.
   foreach ($fruits as $fruit) {
       echo "Fruit : " . $fruit . "<br>";
   }
-?>
-```
-
-### 6. Fonctions
-
-Les fonctions permettent de regrouper du code réutilisable.
-
-```
-<?php
-  function greet($name) {
-      return "Hello, " . $name . "!";
-  }
-
-  echo greet("John");
-?>
-```
-
-### 7. Tableaux
-
-Les tableaux permettent de stocker plusieurs valeurs dans une seule variable.
-
-```
-<?php
-  // Tableau indexé
-  $fruits = array("apple", "banana", "cherry");
-  echo $fruits[0]; // Affiche "apple"
-
-  // Tableau associatif
-  $person = array(
-      "name" => "John Doe",
-      "age" => 30,
-      "city" => "New York"
-  );
-  echo $person["name"]; // Affiche "John Doe"
 ?>
 ```
