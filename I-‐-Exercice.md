@@ -20,8 +20,8 @@ Pour récupérer des paramètres passés dans l'URL, vous pouvez utiliser la sup
 
     <?php
     // Récupération des paramètres de l'URL
-    $nom = isset($_GET['nom']) ? $_GET['nom'] : 'Inconnu';
-    $age = isset($_GET['age']) ? $_GET['age'] : 'Inconnu';
+    $nom = $_GET['nom'];
+    $age = $_GET['age'];
     ?>
 
     <p>Nom : <?php echo $nom; ?></p>
@@ -47,8 +47,8 @@ Vous pouvez utiliser les paramètres récupérés pour afficher des messages per
 
     <?php
     // Récupération des paramètres de l'URL
-    $nom = isset($_GET['nom']) ? $_GET['nom'] : 'Inconnu';
-    $age = isset($_GET['age']) ? $_GET['age'] : 'Inconnu';
+    $nom = $_GET['nom'];
+    $age = $_GET['age'];
     ?>
 
     <p>Bonjour, <?php echo $nom; ?>!</p>
@@ -74,8 +74,8 @@ Vous pouvez utiliser des structures conditionnelles pour afficher différents co
 
     <?php
     // Récupération des paramètres de l'URL
-    $nom = isset($_GET['nom']) ? $_GET['nom'] : 'Inconnu';
-    $age = isset($_GET['age']) ? $_GET['age'] : 'Inconnu';
+    $nom = $_GET['nom'];
+    $age = $_GET['age'];
 
     // Utilisation de conditions
     if ($age >= 18) {
