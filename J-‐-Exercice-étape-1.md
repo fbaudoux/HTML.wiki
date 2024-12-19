@@ -11,4 +11,4 @@ Ces 3 paramètres sont :
 
 La page doit afficher "Le résultat de votre opération est " suivi du résultat.
 
-La récupération des paramètres et l'affichage du résultat se font directement au sein de la page, mais il est demandé que le calcul mathématique soit fait dans une fonction PHP
+La récupération des paramètres et l'affichage du résultat se font directement au sein de la page
